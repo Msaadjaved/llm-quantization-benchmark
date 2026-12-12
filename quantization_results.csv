@@ -1,0 +1,7 @@
+model,precision,status,tokens_per_sec,peak_vram_gb,perplexity,gsm8k_accuracy,humaneval_accuracy
+microsoft/Phi-3-mini-4k-instruct,fp16,ok,27.01,7.67,5.977,0.9,0.7
+microsoft/Phi-3-mini-4k-instruct,int8,ok,9.29,4.06,6.095,0.9,0.75
+microsoft/Phi-3-mini-4k-instruct,int4,ok,15.75,2.3,6.458,0.85,0.6
+Qwen/Qwen2-7B-Instruct,fp16,ok,15.5,15.25,oom,0.8,0.6
+Qwen/Qwen2-7B-Instruct,int8,ok,5.74,8.75,8.384,0.75,0.65
+Qwen/Qwen2-7B-Instruct,int4,ok,14.34,5.6,8.568,0.7,0.6
